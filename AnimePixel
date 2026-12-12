@@ -1,1 +1,1 @@
-https://star-scripts.com/api/run/clSth1wN6Ao2BMSy0Fzr2-cZ2yqW0_sA
+loadstring(game:HttpGet("https://star-scripts.com/api/run/clSth1wN6Ao2BMSy0Fzr2-cZ2yqW0_sA"))()
